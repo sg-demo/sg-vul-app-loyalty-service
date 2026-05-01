@@ -4,7 +4,7 @@
 ARG BUILD_DATE
 # Image: registry.sg-vul-app.example/loyalty-service
 ARG APP_VERSION=1.6.2
-FROM amazoncorretto:17.0.9-alpine3.18
+FROM amazoncorretto:17.0.11-alpine3.19
 LABEL org.opencontainers.image.title="loyalty-service-dev"
 ENV JAVA_TOOL_OPTIONS="-agentlib:jdwp=transport=dt_socket,server=y,suspend=n,address=*:5005"
 ENV SPRING_PROFILES_ACTIVE=local
